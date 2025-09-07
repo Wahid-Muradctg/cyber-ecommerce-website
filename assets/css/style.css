@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --main-black: #000;
+    --main-white: #fff;
+    --secondary-charcoal: #2e2e2e;
+
+    --font-family: "Inter", sans-serif;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+}
+
+.button {
+    border: 1px solid var(--main-white);
+    border-radius: 6px;
+    padding: 16px 56px;
+    width: 191px;
+    height: 56px;
+    text-decoration: none;
+    color: var(--main-white);
+    text-align: center;
+}
+
+.btn-change {
+    border: 1px solid var(--main-black);
+    color: var(--main-black);
+}
+
+/* navbar css */
+
+nav .navbar-nav .form-control {
+    width: 350px;
+    height: 35px;
+    background: #f5f5f5;
+}
+
+nav .navbar-nav .form-control::placeholder {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 129%;
+    color: #656565;
+    opacity: 0.5;
+}
+
+nav .navbar-nav .nav-item a {
+    font-weight: 500;
+    font-size: 16px;
+    color: var(--main-black);
+    opacity: 0.3;
+}
+
+
+
+nav .navbar-nav .nav-item a:hover {
+    font-weight: 600;
+    color: var(--main-black);
+    opacity: 1;
+
+}
+
+/* hero section css */
+#hero {
+    padding: 10px 145px;
+    background: linear-gradient(95deg, #211c24 0%, #211c24 100%);
+}
+
+#hero .hero-txt h6 {
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 128%;
+    color: var(--main-white);
+    opacity: 0.4;
+    margin-bottom: 24px;
+}
+
+#hero .hero-txt h1 {
+    font-weight: 100;
+    font-size: 96px;
+    line-height: 75%;
+    letter-spacing: -0.01em;
+    color: var(--main-white);
+    margin-bottom: 24px;
+}
+
+#hero .hero-txt h1 span {
+    font-weight: 600;
+}
+
+#hero .hero-txt p {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 133%;
+    color: #909090;
+    margin-bottom: 24px;
+}
+
+/* special items */
+#item .playstation-txt h2 {
+    font-weight: 500;
+    font-size: 49px;
+    line-height: 82%;
+    color: var(--main-black);
+    margin-bottom: 20px;
+}
+
+#item .playstation-txt p {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 171%;
+    color: #909090;
+}
+
+#item .airpod {
+    background: #ededed;
+
+}
+
+#item .airpod-txt h2 {
+    font-weight: 300;
+    font-size: 29px;
+    line-height: 138%;
+    color: var(--main-black);
+}
+
+#item .airpod-txt h2 span {
+    font-weight: 500;
+}
+
+#item .visionpro {
+    background: #353535;
+}
+
+#item .visionpro-txt h2 {
+    font-weight: 300;
+    font-size: 29px;
+    line-height: 138%;
+    color: var(--main-white);
+}
+
+#item .visionpro-txt h2 span {
+    font-weight: 500;
+}
+
+#item .visionpro-txt p {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 171%;
+    color: #909090;
+}
+
+#item .macair {
+
+    background: #ededed;
+}
+
+#item .macair-txt {
+    margin: 117px 12px 117px 56px;
+}
+
+#item .macair-txt h2 {
+    font-weight: 100;
+    font-size: 64px;
+    line-height: 87%;
+    color: var(--main-black);
+}
+
+#item .macair-txt h2 span {
+    font-weight: 500;
+}
+
+#item .macair-txt p {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 171%;
+    color: #909090;
+    margin-bottom: 30px;
+}
+
+/* catagory css */
+#catagory {
+    background: #fafafa;
+    height: 350px;
+}
+
+#catagory .heading h6 {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 133%;
+    letter-spacing: 0.01em;
+    color: var(--main-black);
+    padding-top: 50px;
+}
+
+#catagory a img {
+    margin: 20px 0;
+}
