@@ -1,0 +1,309 @@
+@media (max-width:991px) {
+
+    .button-dark {
+        border-radius: 8px;
+        padding: 12px 60px;
+        width: 139px;
+        height: 48px;
+        background: var(--main-black);
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 171%;
+        text-align: center;
+        color: var(--main-white);
+    }
+
+    .product-card {
+        border-radius: 9px;
+        padding: 10px 8px;
+        width: 163px;
+        height: 360px;
+    }
+
+    .product-card .product-card-img .product-img {
+        width: 104px;
+        height: 104px;
+    }
+
+    .product-card .product-card-txt p {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 150%;
+        text-align: center;
+        color: var(--main-black);
+    }
+
+    .product-card .product-card-txt h6 {
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 100%;
+        letter-spacing: 0.03em;
+        text-align: center;
+        color: var(--main-black);
+    }
+
+    nav .navbar-nav .form-control {
+        width: 200px;
+        height: 25px;
+        background: #f5f5f5;
+        margin-left: 35px;
+    }
+
+    #hero {
+        padding: 88px 16px 0px;
+    }
+
+    #hero .hero-txt h6 {
+        font-weight: 600;
+        font-size: 25px;
+        line-height: 128%;
+        text-align: center;
+        color: var(--main-white);
+        opacity: 0.4;
+    }
+
+    #hero .hero-txt h1 {
+        font-weight: 100;
+        font-size: 72px;
+        line-height: 100%;
+        letter-spacing: -0.01em;
+        text-align: center;
+        color: var(--main-white);
+    }
+
+    #hero .hero-txt p {
+        font-weight: 500;
+        font-size: 19px;
+        line-height: 126%;
+        text-align: center;
+        color: #909090;
+    }
+
+    #item .playstation-img .d-block {
+        margin-top: 50px;
+    }
+
+    #item .playstation-txt {
+        margin: 24px 16px 40px;
+    }
+
+    #item .playstation-txt h2 {
+        font-weight: 300;
+        font-size: 34px;
+        line-height: 118%;
+        text-align: center;
+        color: var(--main-black);
+    }
+
+    #item .playstation-txt p {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 150%;
+        text-align: center;
+        color: #909090;
+
+    }
+
+    #item .airpod-img .d-block {
+        margin-top: 50px;
+    }
+
+    #item .airpod-txt {
+        margin: 24px 16px 40px;
+    }
+
+    #item .airpod-txt h2 {
+        font-weight: 300;
+        font-size: 34px;
+        line-height: 118%;
+        text-align: center;
+        color: var(--main-black);
+    }
+
+    #item .airpod-txt p {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 150%;
+        text-align: center;
+        color: #909090;
+    }
+
+    #item .visionpro-img .d-block {
+        margin-top: 10px;
+    }
+
+    #item .visionpro-txt {
+        margin: 24px 16px 40px;
+    }
+
+    #item .visionpro-txt h2 {
+        font-weight: 300;
+        font-size: 34px;
+        line-height: 118%;
+        text-align: center;
+        color: var(--main-white);
+    }
+
+    #item .visionpro-txt p {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 150%;
+        text-align: center;
+        color: #909090;
+    }
+
+    #item .macair-img .d-block {
+        margin-left: 50px;
+    }
+
+    #item .macair-txt {
+        margin: 24px 16px 40px;
+    }
+
+    #item .macair-txt h2 {
+        font-weight: 500;
+        font-size: 34px;
+        line-height: 118%;
+        margin-left: ;
+        text-align: center;
+        color: var(--main-black);
+    }
+
+    #item .macair-txt h2 span {
+        font-weight: 300;
+    }
+
+    #item .macair-txt p {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 150%;
+        text-align: center;
+        color: #909090;
+    }
+
+    #item .macair-txt a .btn-change {
+        width: 343px;
+        height: 56px;
+    }
+
+    #catagory {
+        height: 624px;
+    }
+
+    #catagory .row a img {
+        width: 165px;
+        margin-bottom: 16px;
+    }
+
+    #product .product-link ul li a {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 200%;
+        text-align: center;
+        color: #8b8b8b;
+    }
+
+    #special-products .special-product-card {
+        padding: 2px 10px;
+        width: 375px;
+        height: 723px;
+        min-width: 280px;
+    }
+
+    #special-products .special-product-img {
+        width: 321px;
+        height: 331px;
+    }
+
+    #special-products .special-product-txt {
+        margin: 0 10px 40px;
+    }
+
+    #special-products .special-product-txt h3 {
+        font-weight: 300;
+        font-size: 49px;
+        line-height: 98%;
+        color: var(--main-black);
+    }
+
+    #special-products .special-product-txt p {
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 171%;
+        text-align: center;
+        color: #909090;
+    }
+
+    #special-products .macair h3 {
+        color: var(--main-white);
+    }
+
+    #discount {
+        margin: 56px 0;
+    }
+
+    #discount .heading h4 {
+        font-weight: 500;
+        font-size: 24px;
+        line-height: 133%;
+        text-align: center;
+        color: var(--main-black);
+    }
+
+    #banner {
+        background-image: url(../images/mobile/Banner\ 2.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        padding: 104px 16px;
+        width: 375px;
+        height: 512px;
+
+    }
+
+    #banner .banner-txt .positoning {
+        margin-top: 10px;
+    }
+
+    #banner .banner-txt h2 {
+        font-weight: 100;
+        font-size: 48px;
+        line-height: 150%;
+        letter-spacing: -0.01em;
+        text-align: center;
+        color: var(--main-white);
+    }
+
+    #banner .banner-txt p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 200%;
+        text-align: center;
+        color: #787878;
+    }
+
+    #footer {
+        padding: 48px 32px;
+    }
+
+    #footer .info-txt p {
+        font-weight: 400;
+        font-size: 13px;
+        line-height: 185%;
+
+        color: #cfcfcf;
+    }
+
+    #footer .info-link li a {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 229%;
+
+        color: #cfcfcf;
+    }
+
+    #footer .social-icon {
+        margin-left: 35px;
+    }
+
+}
