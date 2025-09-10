@@ -15,9 +15,9 @@
 
     .product-card {
         border-radius: 9px;
-        padding: 10px 8px;
+        padding: 24px 12px;
         width: 163px;
-        height: 360px;
+        height: 352px;
     }
 
     .product-card .product-card-img .product-img {
@@ -31,6 +31,11 @@
         line-height: 150%;
         text-align: center;
         color: var(--main-black);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: fit-content;
+
     }
 
     .product-card .product-card-txt h6 {
